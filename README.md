@@ -1,8 +1,7 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="/card-dark.svg">
-  <img alt="Nandrasana Tojo, Full Stack Developer. I build web apps from the database to the button. Stack: JavaScript, TypeScript, React, HTML5 and CSS, MUI, Tailwind CSS, Node.js, Express, Python, REST, GraphQL, RabbitMQ, Redis, Git and GitHub, Docker, AWS." src="/card-light.svg" width="100%">
-</picture>
+<a href="https://www.linkedin.com/in/donnat-ratojonandrasana/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="32%"></a><a href="https://github.com/NandrasanaTojo?tab=repositories"><img src="assets/btn-repos.svg" alt="My repositories" width="32%"></a><a href="https://web.facebook.com/nandrasanatojo90"><img src="assets/btn-facebook.svg" alt="Facebook" width="32%"></a>
+
+<img src="assets/card.svg" alt="Nandrasana Tojo, Full Stack Developer. Frontend: React, TypeScript, JavaScript, HTML5, CSS, MUI, Tailwind. Backend: Node.js, Express, Python, REST, GraphQL. Queues and cache: RabbitMQ, Redis. Infra and tools: Docker, AWS, Git, GitHub." width="100%">
 
 </div>
