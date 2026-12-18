@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Nandrasana Tojo, Full Stack Developer</title>
+  <desc id="d">Animated banner with the name Nandrasana Tojo and an orbit diagram of UI, API and infrastructure.</desc>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#D3CAB6"/>
+    </pattern>
+    <radialGradient id="glow" cx="1030" cy="190" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C4501B" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#C4501B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="1" y="1" width="1278" height="378" rx="22"/></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="22" fill="#F7F3EA"/>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="380" fill="url(#dots)" opacity="0.65"/>
+    <rect width="1280" height="380" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="22" fill="none" stroke="#DDD5C4"/>
+
+  <!-- orbit system: UI / API / infrastructure -->
+  
+  <circle cx="1030" cy="190" r="62" fill="none" stroke="#D9D1BF" stroke-width="1.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 1030 190" to="360 1030 190" dur="16s" repeatCount="indefinite"/>
+    <circle cx="1092" cy="190" r="7" fill="#C4501B"/>
+  </g>
+  
+  <circle cx="1030" cy="190" r="100" fill="none" stroke="#D9D1BF" stroke-width="1.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="500 1030 190" to="140 1030 190" dur="26s" repeatCount="indefinite"/>
+    <circle cx="1130" cy="190" r="7" fill="#2F6F62"/>
+  </g>
+  
+  <circle cx="1030" cy="190" r="140" fill="none" stroke="#D9D1BF" stroke-width="1.4" stroke-dasharray="3 7"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="250 1030 190" to="610 1030 190" dur="40s" repeatCount="indefinite"/>
+    <circle cx="1170" cy="190" r="6" fill="#F7F3EA" stroke="#1B1A17" stroke-width="2.5"/>
+  </g>
+  <circle cx="1030" cy="190" r="11" fill="#C4501B"/>
+  <circle cx="1030" cy="190" r="11" fill="none" stroke="#C4501B" stroke-width="1.5">
+    <animate attributeName="r" values="11;34" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1030" y="356" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="4" fill="#6B675D">UI  ·  API  ·  INFRA</text>
+
+  <!-- eyebrow -->
+  <line x1="72" y1="104" x2="104" y2="104" stroke="#C4501B" stroke-width="2"/>
+  <text x="120" y="109" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="4.5" fill="#C4501B">FULL STACK DEVELOPER</text>
+
+  <!-- name -->
+  <text x="70" y="186" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'DejaVu Serif', serif" font-size="78" fill="#1B1A17" letter-spacing="-1.5">Nandrasana <tspan font-style="italic" fill="#C4501B">Tojo</tspan></text>
+
+  <!-- tagline -->
+  <text x="72" y="234" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#6B675D">I turn complex problems into clean, dependable software.</text>
+
+  <!-- rotating status line -->
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.30;0.34;1" dur="9s" begin="0s" repeatCount="indefinite"/>
+    <text x="72" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C4501B">&gt;</text>
+    <text x="98" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#6B675D" xml:space="preserve">now shipping APIs that scale</text>
+    <rect x="369.8" y="278" width="9" height="18" fill="#C4501B">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.30;0.34;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+    <text x="72" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C4501B">&gt;</text>
+    <text x="98" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#6B675D" xml:space="preserve">now crafting interfaces people enjoy</text>
+    <rect x="446.6" y="278" width="9" height="18" fill="#C4501B">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.30;0.34;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+    <text x="72" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C4501B">&gt;</text>
+    <text x="98" y="292" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#6B675D" xml:space="preserve">now automating the boring parts</text>
+    <rect x="398.6" y="278" width="9" height="18" fill="#C4501B">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
