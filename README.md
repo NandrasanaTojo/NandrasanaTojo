@@ -1,65 +1,117 @@
-
 <div align="center">
 
-# Hello , My name is Nandrasana Tojo 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Nandrasana Tojo — Full Stack Developer" src="assets/header-light.svg" width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=2000&pause=500&color=00D8FF&center=true&vCenter=true&width=800&height=100&lines=Full+Stack+Developer+%F0%9F%9A%80;Problem+Solver+%F0%9F%A7%A9" alt="Typing SVG" />
+<br>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+<a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+<a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp;
+<a href="#how-i-work"><b>How I work</b></a> &nbsp;·&nbsp;
+<a href="#activity"><b>Activity</b></a>
 
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400">
-</div>
+<br>
 
+## About
 
-## 📊 GitHub Analytics
+I'm a full stack developer who likes the whole journey of a product: the interface people touch, the API behind it, and the infrastructure that keeps it running at 3 a.m. I care about code that is easy to read, easy to change and hard to break.
 
-<div align="center">
-<img width="390" src="https://github-readme-stats.vercel.app/api?username=NandrasanaTojo&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" alt="GitHub Stats"/>
-
-<img width="390" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NandrasanaTojo&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
-</div>
-
-<div align="center">
-<img width="390" src="https://streak-stats.demolab.com/?user=NandrasanaTojo&theme=react&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" alt="GitHub Streak"/>
-
-<img width="390" src="https://github-readme-activity-graph.vercel.app/graph?username=NandrasanaTojo&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B6B" alt="Activity Graph"/>
-</div>
-
----
-
-## 🏆 Achievements & Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=NandrasanaTojo&theme=discord&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="GitHub Trophies"/>
-</div>
-
----
-
-## 🎨 Skills & Expertise
-
-```mermaid
-mindmap
-  root((🚀 NandrasanaTojo))
-    Frontend 💻
-      JavaScript
-      TypeScript  
-      React
-      HTML5/CSS
-      Mui
-      Tailwind
-    Backend ⚙️
-      Node.js
-      Express.js
-      Python
-      RESTful APIs
-      GraphQL
-      RabbitMq
-      Redis
-    Tools 🛠️
-      Git/GitHub
-      Docker
-      AWS
+```ts
+const tojo = {
+  role: "Full Stack Developer",
+  strengths: ["Problem solving", "Scalable APIs", "Polished UIs"],
+  dailyDriver: ["TypeScript", "React", "Node.js"],
+  principle: "Make the simple thing work, then make it great.",
+} as const;
 ```
+
+<br>
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Frontend: JavaScript, TypeScript, React, HTML5/CSS, MUI, Tailwind CSS. Backend: Node.js, Express, Python, REST, GraphQL, RabbitMQ, Redis. Infra and tools: Git/GitHub, Docker, AWS." src="assets/stack-light.svg" width="100%">
+</picture>
+
+<br>
+
+## How I work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Clarity first</b><br>
+      <sub>Clear names, small functions, honest comments. The next developer is often me in six months.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Ship small, ship often</b><br>
+      <sub>Short feedback loops beat big reveals. Ship, learn, improve.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Measure, then optimise</b><br>
+      <sub>Real data decides what needs to be fast. Everything else stays simple.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!--
+  SELECTED WORK — fill this in with your real projects, then remove the comment markers.
+
+## Selected work
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**project-name**](https://github.com/NandrasanaTojo/project-name) | One sentence on the problem it solves | `TypeScript` `React` `Node.js` |
+| [**project-name**](https://github.com/NandrasanaTojo/project-name) | One sentence on the problem it solves | `Python` `Redis` `Docker` |
+
+<br>
+-->
+
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NandrasanaTojo&show_icons=true&hide_border=true&bg_color=00000000&title_color=F2B35E&text_color=ECE7DC&icon_color=F2B35E&ring_color=F2B35E&custom_title=GitHub%20at%20a%20glance&include_all_commits=true&rank_icon=percentile">
+  <img height="195" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=NandrasanaTojo&show_icons=true&hide_border=true&bg_color=00000000&title_color=C4501B&text_color=1B1A17&icon_color=C4501B&ring_color=C4501B&custom_title=GitHub%20at%20a%20glance&include_all_commits=true&rank_icon=percentile">
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NandrasanaTojo&layout=donut&hide_border=true&bg_color=00000000&title_color=F2B35E&text_color=ECE7DC&langs_count=6&custom_title=Languages">
+  <img height="195" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NandrasanaTojo&layout=donut&hide_border=true&bg_color=00000000&title_color=C4501B&text_color=1B1A17&langs_count=6&custom_title=Languages">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=NandrasanaTojo&theme=transparent&hide_border=true&ring=F2B35E&fire=F2B35E&currStreakNum=ECE7DC&currStreakLabel=F2B35E&sideNums=ECE7DC&sideLabels=8C919E&dates=8C919E">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=NandrasanaTojo&theme=transparent&hide_border=true&ring=C4501B&fire=C4501B&currStreakNum=1B1A17&currStreakLabel=C4501B&sideNums=1B1A17&sideLabels=6B675D&dates=6B675D">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NandrasanaTojo&bg_color=0D1117&color=8C919E&line=F2B35E&point=ECE7DC&area=true&area_color=F2B35E&title_color=F2B35E&hide_border=true&custom_title=Contributions%20%E2%80%94%20last%2031%20days&radius=12">
+  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=NandrasanaTojo&bg_color=FFFFFF&color=6B675D&line=C4501B&point=1B1A17&area=true&area_color=C4501B&title_color=C4501B&hide_border=true&custom_title=Contributions%20%E2%80%94%20last%2031%20days&radius=12">
+</picture>
+
+</div>
+
+<br>
+
+<!--
+  CONTACT — add the links you want to make public, then remove the comment markers.
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/your-handle) &nbsp;·&nbsp; [Email](mailto:you@example.com) &nbsp;·&nbsp; [Portfolio](https://your-site.dev)
+
+<br>
+-->
+
+<div align="center">
+  <sub>Thanks for stopping by. If you have a hard problem, I'd like to hear about it.</sub>
+</div>
